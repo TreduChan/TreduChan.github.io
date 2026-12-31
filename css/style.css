@@ -22,6 +22,7 @@ a:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .intro{padding-block:56px 44px}
 h1{font-size:clamp(40px,7vw,68px);letter-spacing:-.02em}
 .intro p{font-size:19px;margin-top:10px;max-width:58ch}
+.intro .goal{font-size:17px;border-left:3px solid var(--orange);padding-left:12px;margin-top:18px}
 
 h2{font-size:22px;padding-bottom:8px;border-bottom:2px solid var(--orange)}
 section{padding-bottom:44px}
