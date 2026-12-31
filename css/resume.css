@@ -1,0 +1,23 @@
+@font-face{font-family:"Familjen Grotesk";src:url(/fonts/familjen-grotesk.woff2) format("woff2");font-weight:400 700}
+@font-face{font-family:"Instrument Sans";src:url(/fonts/instrument-sans.woff2) format("woff2");font-weight:400 700}
+@page{size:A4;margin:15mm 17mm}
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#111;color:#2b2b2b;font:15.5px/1.5 "Instrument Sans",system-ui,sans-serif}
+.bar{color:#e8e8e8;max-width:820px;margin:auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:0 22px}
+.bar a{padding-block:10px;font-weight:600;color:inherit;text-underline-offset:.2em}
+main{max-width:820px;margin:0 auto 40px;background:#fff;padding:clamp(24px,6vw,60px)}
+h1,h2,h3{font-family:"Familjen Grotesk",system-ui,sans-serif;line-height:1.1;margin:0}
+h1{font-size:42px;letter-spacing:-.01em}
+h2{font-size:21px;color:#b3262b;margin-top:26px;padding-bottom:5px;border-bottom:1.5px solid #2b2b2b}
+h3{font-size:17.5px;margin-top:13px}
+p{margin:5px 0 0}
+a{color:inherit}
+.contact{margin-top:8px}
+.lead{margin-top:14px;max-width:66ch}
+.made{color:#5a5a5a;font-size:14px}
+dl{margin:12px 0 0;display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:5px 16px}
+dt{font-weight:700}dd{margin:0}
+article{break-inside:avoid}
+@media(max-width:480px){dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:8px}}
+@media print{body{background:#fff;font-size:10.8pt}.bar{color:#e8e8e8;display:none}main{max-width:none;margin:0;padding:0}h1{font-size:29pt}h2{font-size:16pt;margin-top:18pt}h3{font-size:13.2pt;margin-top:12pt}.made{font-size:9.8pt}}
