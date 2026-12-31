@@ -20,4 +20,4 @@ dl{margin:12px 0 0;display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:5p
 dt{font-weight:700}dd{margin:0}
 article{break-inside:avoid}
 @media(max-width:480px){dl{grid-template-columns:minmax(0,1fr);gap:0}dd{margin-bottom:8px}}
-@media print{body{background:#fff;font-size:10.8pt}.bar{color:#e8e8e8;display:none}main{max-width:none;margin:0;padding:0}h1{font-size:29pt}h2{font-size:16pt;margin-top:18pt}h3{font-size:13.2pt;margin-top:12pt}.made{font-size:9.8pt}}
+@media print{body{background:#fff;font-size:10.2pt;line-height:1.42}.bar{color:#e8e8e8;display:none}main{max-width:none;margin:0;padding:0}h1{font-size:29pt}h2{font-size:14.5pt;margin-top:14pt}h3{font-size:12pt;margin-top:9pt}.made{font-size:9.4pt}p{margin-top:3px}}
