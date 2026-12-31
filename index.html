@@ -1,81 +1,96 @@
 <!DOCTYPE html>
-<title>Portfolio</title>
-<html>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="/css/style.css" type="text/css">
-<link rel="stylesheet" href="/css/index.css" type="text/css">
-<script src="/js/scripts.js"></script>
-
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rio Alasuvanto</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Rio Alasuvanto builds web apps, mobile apps and small games in Finland. Projects, résumé and contact.">
+  <meta property="og:title" content="Rio Alasuvanto">
+  <meta property="og:description" content="Web apps, mobile apps and small games, made in Finland.">
+  <meta property="og:image" content="https://treduchan.github.io/images/share.jpg">
+  <meta property="og:url" content="https://treduchan.github.io/">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" href="/images/favicon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
 <body>
-    <div class="main">
-        <!-- Header Section -->
-        <header class="main-header">
-            <h1>I'm Rio Alasuvanto.</h1>
-            <div class="profile-pic">    
-                <img class="borzoi" src="/images/Borzoi.jpg" alt="kiva kuva">
-            </div>
-        </header>
-
-        <!-- About Section -->
-        <div class="content-box" id="content-section">
-            <h2>My Name</h2>
-            <hr class="line">
-            <p>
-                I'm a 19-year-old boy from Tampere who has a good understanding of digital devices and excels in
-                English. I'm a fast learner, socially adaptable, and get along well with others. In my free time, I
-                enjoy hanging out with friends.
-            </p>
-        </div>
-
-        <!--Skill Section-->
-        <div class="content-box" id="content-section">
-            <h2>My Skills</h2>
-            <hr class="line">
-
-            <ul class="skills">
-                <li class="list-item">Web development: HTML, CSS, JavaScript, React</li>
-                <li class="list-item">Database management: SQL, MySQL</li>
-                <li class="list-item">Operating systems: Windows</li>
-                <li class="list-item">Troubleshooting and problem-solving</li>
-                <li class="list-item">Strong attention to detail and organization</li>
-                <li class="list-item">Effective verbal and written communication</li>
-                <li class="list-item">Adaptability and quick learning</li>
-            </ul>
-        </div>
-
-        <!--Projects section-->
-        <div class="content-box" id="content-section">
-            <h2>My Projects</h2>
-            <hr class="line">
-            <ul>
-                <li class="list-item">
-                    <a href="./fanikauppa/index.html" class="list-item">Developed a web-based application using React and HTML/CSS, showcasing effective front-end design and back-end functionality.</a>
-                </li> 
-                <li class="list-item">
-                    <a href="https://play.unity.com/mg/other/webgl-builds-298721" class="list-item">Created a platformer using Unity</a>
-                </li>
-            </ul>
-        </div>
-
-        <!-- Contact Section -->
-        <div class="content-box" id="content-section">
-            <h2>Contact Me</h2>
-            <hr class="line">
-            <p>
-                Tampere, Finland
-            </p>
-            <p>
-                &#9742;Phone: +358401397588
-            </p>
-            <p>
-                &#9993; Email:rioalasuvanto@gmail.com
-            </p>
-            <button class="download-button">
-                <a href="/images/Resume-Rio-Alasuvanto.pdf" download>
-                <p>Download Resume</p>
-            </button>
-        </div>
+  <header class="top">
+    <div class="wrap">
+      <a class="name" href="/">Rio Alasuvanto</a>
+      <nav aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a href="/resume/">Résumé</a>
+      </nav>
     </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <h1>Rio Alasuvanto</h1>
+      <p>I build web apps, mobile apps and small games in Finland. I studied information and communications technology at Tredu in Tampere.</p>
+    </div>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="project wide">
+          <img src="/images/hotel.webp" width="1600" height="1000" alt="Hotel booking page with a date search and rooms with prices">
+          <div>
+            <h3>Hotel room booking</h3>
+            <p>Guests search free rooms by date, see the full price and book. Admins manage rooms and bookings.</p>
+            <p>A group project for a DevOps course at VAMK. I built the booking and login features, the Docker setup and the final design.</p>
+            <p class="made">React, TypeScript, Node.js, MariaDB, Docker, Jenkins</p>
+            <p class="link"><a href="https://github.com/TreduChan/DevOps">View the code</a></p>
+          </div>
+        </article>
+        <article class="project">
+          <h3>Weather Lake</h3>
+          <p>A live wallpaper for Android that follows the weather where you are.</p>
+          <p class="made">Android, Open-Meteo weather data</p>
+        </article>
+        <article class="project">
+          <h3>Life management app</h3>
+          <p>A to-do list that puts your three most important tasks next to the weather. It also tells you when it is windy enough to kitesurf.</p>
+          <p class="made">C#, .NET MAUI, SQLite</p>
+          <p class="link"><a href="https://github.com/TreduChan/LifeManagementApp">View the code</a></p>
+        </article>
+        <article class="project">
+          <h3>KesäProject</h3>
+          <p>A platform game from summer 2021. You can play it in the browser.</p>
+          <p class="made">Unity, C#</p>
+          <p class="link"><a href="https://play.unity.com/mg/other/webgl-builds-298721">Play the game</a></p>
+        </article>
+        <article class="project">
+          <h3>Shopping cart</h3>
+          <p>One of my first React apps: a small shop with a cart and a delivery form. The shop is in Finnish.</p>
+          <p class="made">React, JavaScript, CSS</p>
+          <p class="link"><a href="/fanikauppa/index.html">Open the shop</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl>
+        <div><dt>Web</dt><dd>HTML, CSS, JavaScript, TypeScript, React, Tailwind CSS, PHP</dd></div>
+        <div><dt>Server</dt><dd>Node.js, Express, SQL, MySQL, MariaDB</dd></div>
+        <div><dt>Apps and games</dt><dd>C#, .NET MAUI, Unity</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub Actions, Docker, Jenkins</dd></div>
+        <div><dt>Languages</dt><dd>Finnish (first language), English (excellent)</dd></div>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact">
+        <a href="mailto:rioalasuvanto@gmail.com">rioalasuvanto@gmail.com</a>
+        <a href="https://github.com/TreduChan">GitHub</a>
+        <a href="/resume/">Résumé in English</a>
+        <a href="/resume/fi.html" lang="fi">Ansioluettelo suomeksi</a>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
